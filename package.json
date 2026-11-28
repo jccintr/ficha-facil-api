@@ -1,0 +1,39 @@
+{
+  "name": "ficha-facil-api",
+  "version": "0.1.0",
+  "description": "API do Ficha Fácil",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "migrate": "node --env-file-if-exists=.env src/scripts/migrate.js",
+    "migrate:fresh": "node --env-file-if-exists=.env src/scripts/migrate-fresh.js",
+    "criar-admin": "node --env-file-if-exists=.env src/scripts/criar-admin.js",
+    "seed:demo": "node --env-file-if-exists=.env src/scripts/seed-demo.js",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "confirmar-pagamento": "node --env-file-if-exists=.env src/scripts/confirmar-pagamento.js",
+    "preco": "node --env-file-if-exists=.env src/scripts/preco.js",
+    "criar-admin-plataforma": "node --env-file-if-exists=.env src/scripts/criar-admin-plataforma.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^10.6.1",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^5.1.1",
+    "embedded-postgres": "^19.0.0-beta.20",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.1"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  }
+}
